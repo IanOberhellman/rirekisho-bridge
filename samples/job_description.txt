@@ -1,0 +1,25 @@
+AI Operations Intern — Sakura Robotics K.K. (Tokyo, hybrid)
+
+Sakura Robotics builds warehouse automation systems for Japanese logistics companies. Our AI operations team keeps our internal AI tools, datasets, and content pipelines running.
+
+Responsibilities:
+- Build and maintain AI-assisted workflows for internal teams (document processing, report generation, data entry automation)
+- Maintain and quality-check structured datasets used by our sales and marketing teams
+- Write and refine prompts for internal LLM tools; document what works
+- Create workflow documentation and train team members on internal tools
+- Support the marketing team with AI-generated content review
+
+Requirements:
+- Currently enrolled in a university program (any major)
+- Hands-on experience with AI tools (ChatGPT, Claude, or similar) beyond casual use
+- Experience with spreadsheets (Google Sheets or Excel) for real data work
+- Experience with a low-code automation platform (Power Automate, Zapier, n8n, or similar)
+- Strong written English; ability to document processes clearly
+
+Nice to have:
+- Basic Python
+- Japanese language ability
+- Experience coordinating tasks across a team
+- Portfolio of AI-assisted projects (GitHub, personal site)
+
+Compensation: ¥1,400/hour, 15-20 hours/week, minimum 3 months.

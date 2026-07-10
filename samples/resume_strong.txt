@@ -1,0 +1,22 @@
+KENJI TANAKA
+Tokyo, Japan | kenji.tanaka@example.com
+
+EDUCATION
+Waseda University — B.A. International Business, expected 2027
+
+EXPERIENCE
+
+AI & Data Operations Intern — Yamato Media Group, Tokyo (Jan 2026 – Jun 2026)
+- Built an automated content pipeline using Microsoft Power Automate and SharePoint that converted editorial plans into tracked tasks, eliminating duplicate assignments through ID validation
+- Maintained priority-ranked datasets covering 400+ products in Google Sheets, used daily by a 6-person content team
+- Wrote and iterated prompt templates for the team's internal ChatGPT workflows; documented winning prompts in a shared playbook adopted by all interns
+- Created onboarding documentation and trained 4 new interns on the content workflow
+
+Marketing Assistant (part-time) — Sakura Cafe Chain, Tokyo (2025)
+- Managed weekly social content calendar in Google Sheets; used AI image tools for menu promotions
+
+SKILLS
+ChatGPT / Claude (daily use, prompt libraries), Microsoft Power Automate, SharePoint, Google Sheets (pivot tables, QUERY), workflow documentation, basic Python (in progress), English (native), Japanese (conversational)
+
+PORTFOLIO
+github.com/kenjitanaka-example — AI-assisted workflow demos and prompt libraries
